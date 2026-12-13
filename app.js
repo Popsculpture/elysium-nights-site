@@ -10,7 +10,7 @@ const classes = [
 // Books live in Google Drive. Upload new versions with Manage versions so these IDs never change.
 const HANDBOOK_URL='https://drive.google.com/file/d/1WEcqaKJwGbDxiKOOQobW4b7CWUzFVkXg/view?usp=sharing';
 // Paste the Apps Script web app URL here (see apps-script/books-feed.gs). Empty keeps the typed date lines.
-const BOOKS_FEED_URL='https://script.google.com/macros/s/AKfycbxX1s2zvvqAPvYgeSk5dNI0HAurAIDD0Fxoty5kgqbgxc5jd4M-6fpy4HBW1h7uIyLQ2w/exec';
+const BOOKS_FEED_URL='https://script.google.com/macros/s/AKfycbzcxxJ_oMUBJMwYkNwOlwiUBuXRqKDlefFCdfR2yiUe9W9xyjrwEgc0fH8tfwtQ88rKOQ/exec';
 const species = [
  {name:'Human',plural:'Humans',tagline:"Fragility never made them gentle.",description:"Humans adapt quickly, even to things they probably shouldn’t get used to. They’re good at improvising and better at convincing themselves a bad idea will work. When one plan falls apart, they usually find another, hoping all that effort will leave them something worth passing on.",lineage:'FreeBorn',trait:'Relentless Will'},
  {name:'Verdine',plural:'Verdine',tagline:"They were supposed to fix the world.",description:"Engineered to clean up a dying planet, the Verdine were abandoned when the work stopped being profitable. Their bodies can handle smog, polluted water, and industrial waste that would kill most people. Many still tend the blocks everyone else gave up on, and keep them livable.",lineage:'Floral',trait:'Ecological Filter'},
